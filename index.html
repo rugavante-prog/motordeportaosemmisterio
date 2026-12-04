@@ -9,7 +9,7 @@
 <meta property="og:description" content="Do portão que não abre ao serviço resolvido: defeitos do motor de portão em mapas visuais.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#2e3236">
-<link rel="preload" as="image" href="img/hero.webp" fetchpriority="high">
+<link rel="preload" as="image" href="img/hero.webp?v=2" fetchpriority="high">
 <style>
 :root{
   --bg:#f5f5f2;--fg:#2e3236;--card:#fff;--primary:#1f5faf;--navy:#2e3236;--navy-fg:#f1f2f3;
@@ -196,7 +196,7 @@ window.redirectWithParams = redirectWithParams;
 <section style="padding-top:40px"><div class="wrap">
   <span class="badge">Motor de Portão Sem Mistério</span>
   <h1><em>60 Mapas Visuais</em> para descobrir o defeito do motor de portão e resolver sem trocar peça no chute — mesmo que você nunca tenha aberto uma central</h1>
-  <div class="media"><img data-ph="img/hero.webp · mockup + instalador ~50 anos ao lado do portão" src="img/hero.webp" width="1000" height="667" alt="Material Motor de Portão Sem Mistério com 60 mapas visuais" fetchpriority="high" decoding="async" style="width:100%;height:auto;border-radius:24px;box-shadow:var(--shadow-soft)"></div>
+  <div class="media"><img data-ph="img/hero.webp · mockup + instalador ~50 anos ao lado do portão" src="img/hero.webp?v=2" width="1000" height="667" alt="Material Motor de Portão Sem Mistério com 60 mapas visuais" fetchpriority="high" decoding="async" style="width:100%;height:auto;border-radius:24px;box-shadow:var(--shadow-soft)"></div>
   <p class="lead">Do portão que não abre ao serviço resolvido: entenda de forma simples e visual o que o motor está te dizendo e o que conferir primeiro — mesmo que hoje você dependa de vídeo pra tudo.</p>
   <ul class="list mt8">
     <li>✅ Ache o defeito pelo que o portão está fazendo</li>
@@ -272,7 +272,7 @@ window.redirectWithParams = redirectWithParams;
 <!-- 10 -->
 <section><div class="wrap">
   <h2>Tudo que você vai receber</h2>
-  <div class="media"><img data-ph="img/kit-completo.webp · material + 4 bônus" src="img/kit-completo.webp" width="800" height="800" alt="Kit Completo Motor de Portão Sem Mistério" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:24px;box-shadow:var(--shadow-soft)"></div>
+  <div class="media"><img data-ph="img/kit-completo.webp · material + 4 bônus" src="img/kit-completo.webp?v=2" width="800" height="800" alt="Kit Completo Motor de Portão Sem Mistério" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:24px;box-shadow:var(--shadow-soft)"></div>
   <ul class="list mt8">
     <li>✅ 60 mapas</li>
     <li>✅ 5 categorias, do defeito à manutenção</li>
@@ -292,7 +292,7 @@ window.redirectWithParams = redirectWithParams;
     <div class="plan best">
       <span class="ribbon">Mais vendido</span>
       <h3>Kit Completo</h3>
-      <img class="kimg" data-ph="img/kit-completo.webp · material + 4 bônus" src="img/kit-completo.webp" width="800" height="800" alt="Kit Completo Motor de Portão Sem Mistério com os 4 bônus" loading="lazy" decoding="async">
+      <img class="kimg" data-ph="img/kit-completo.webp · material + 4 bônus" src="img/kit-completo.webp?v=2" width="800" height="800" alt="Kit Completo Motor de Portão Sem Mistério com os 4 bônus" loading="lazy" decoding="async">
       <p class="amount">de <s>R$77,90</s> por <strong>R$37,00</strong> à vista · sem mensalidade</p>
       <ul>
         <li>✅ Pack completo com os 60 mapas</li>
@@ -312,7 +312,7 @@ window.redirectWithParams = redirectWithParams;
     </div>
     <div class="plan">
       <h3>Kit Básico</h3>
-      <img class="kimg" data-ph="img/kit-basico.webp · só os 60 mapas" src="img/kit-basico.webp" width="800" height="800" alt="Kit Básico Motor de Portão Sem Mistério com os 60 mapas" loading="lazy" decoding="async">
+      <img class="kimg" data-ph="img/kit-basico.webp · só os 60 mapas" src="img/kit-basico.webp?v=2" width="800" height="800" alt="Kit Básico Motor de Portão Sem Mistério com os 60 mapas" loading="lazy" decoding="async">
       <p class="amount"><strong style="color:var(--fg)">R$19,90</strong> à vista · sem mensalidade</p>
       <ul>
         <li>✅ Todos os 60 mapas</li>
@@ -398,14 +398,14 @@ var B=[
 ];
 function e(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 
-var h="";G.forEach(function(g,gi){h+='<div class="group"><h3>'+g[0]+' '+e(g[1])+'</h3><p>'+e(g[2])+'</p><div class="car" id="c'+gi+'">';g[3].forEach(function(m){var n=String(m[0]).padStart(2,"0"),src='img/mapas/mapa-'+n+'.webp';h+='<div class="slide"><img class="mimg" data-ph="'+src+'" src="'+src+'" width="640" height="960" alt="Mapa visual: '+e(m[1])+'" loading="lazy" decoding="async"><p>'+e(m[1])+'</p></div>'});h+='</div>'+(g[3].length>1?'<div class="arrows"><button type="button" data-c="c'+gi+'" data-d="-1" aria-label="Ver mapas anteriores">‹</button><button type="button" data-c="c'+gi+'" data-d="1" aria-label="Ver mais mapas">›</button></div>':'')+'</div>'});
+var h="";G.forEach(function(g,gi){h+='<div class="group"><h3>'+g[0]+' '+e(g[1])+'</h3><p>'+e(g[2])+'</p><div class="car" id="c'+gi+'">';g[3].forEach(function(m){var n=String(m[0]).padStart(2,"0"),src='img/mapas/mapa-'+n+'.webp?v=2';h+='<div class="slide"><img class="mimg" data-ph="'+src+'" src="'+src+'" width="640" height="960" alt="Mapa visual: '+e(m[1])+'" loading="lazy" decoding="async"><p>'+e(m[1])+'</p></div>'});h+='</div>'+(g[3].length>1?'<div class="arrows"><button type="button" data-c="c'+gi+'" data-d="-1" aria-label="Ver mapas anteriores">‹</button><button type="button" data-c="c'+gi+'" data-d="1" aria-label="Ver mais mapas">›</button></div>':'')+'</div>'});
 document.getElementById("groups").innerHTML=h;
 document.getElementById("groups").addEventListener("click",function(ev){var b=ev.target.closest("button");if(!b)return;var c=document.getElementById(b.dataset.c),s=c.firstElementChild,d=+b.dataset.d;if(!s)return;var max=c.scrollWidth-c.clientWidth,step=s.offsetWidth+16;if(d>0&&c.scrollLeft>=max-4){c.scrollTo({left:0,behavior:"smooth"});return}if(d<0&&c.scrollLeft<=4){c.scrollTo({left:max,behavior:"smooth"});return}c.scrollTo({left:Math.max(0,Math.min(max,c.scrollLeft+step*d)),behavior:"smooth"})});
 
 h="";K.forEach(function(k){h+='<div class="kcard"><h3>'+k[0]+' '+e(k[1])+'</h3><ul>';k[2].forEach(function(t){h+='<li>'+e(t)+'</li>'});if(k[3])h+='<li class="more">E muito mais</li>';h+='</ul></div>'});
 document.getElementById("kit").innerHTML=h;
 
-h="";B.forEach(function(b){var src='img/bonus-'+b[2]+'.webp';h+='<div class="bcard"><img class="bimg" data-ph="'+src+'" src="'+src+'" width="440" height="660" alt="Capa do bônus '+e(b[0])+'" loading="lazy" decoding="async"><h3>🎁 '+e(b[0])+'</h3><p class="price">'+e(b[1])+'</p><p>'+e(b[3])+'</p></div>'});
+h="";B.forEach(function(b){var src='img/bonus-'+b[2]+'.webp?v=2';h+='<div class="bcard"><img class="bimg" data-ph="'+src+'" src="'+src+'" width="440" height="660" alt="Capa do bônus '+e(b[0])+'" loading="lazy" decoding="async"><h3>🎁 '+e(b[0])+'</h3><p class="price">'+e(b[1])+'</p><p>'+e(b[3])+'</p></div>'});
 document.getElementById("bonus").innerHTML=h;
 
 /* Placeholder enquanto as imagens não sobem */
